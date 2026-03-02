@@ -1,0 +1,8 @@
+{
+    "id": 1,
+    "first_name": "Иван",
+    "last_name": "Петров",
+    "email": "ivan.petrov@example.com",
+    "created_at": "01-01-2023 11:11:11",
+    "updated_at": "01-01-2023 11:11:11"
+}
