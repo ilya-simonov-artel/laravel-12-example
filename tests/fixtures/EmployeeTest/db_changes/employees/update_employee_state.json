@@ -1,0 +1,13 @@
+{
+    "updated": [
+        {
+            "id": 1,
+            "first_name": "Пётр",
+            "last_name": "Иванов",
+            "email": "petr.ivanov@example.com",
+            "updated_at": "2024-12-24 11:11:11"
+        }
+    ],
+    "created": [],
+    "deleted": []
+}

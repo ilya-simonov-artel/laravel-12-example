@@ -1,0 +1,60 @@
+@use "variables" as *;
+@import url("https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0 auto;
+  background-color: $color-white;
+  padding: 0;
+  font-family: 'Mulish', sans-serif;
+  letter-spacing: 0.2px;
+  line-height: 20px;
+}
+
+img, svg, video, canvas {
+  max-width: 100%;
+  display: block;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+input {
+  outline: none;
+}
+
+h1 {
+  color: $color-gray-850;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 13px;
+  }
+}
+
+//.content {
+//  padding: 2rem;
+//}
